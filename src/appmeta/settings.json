@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "players": {
+      "type": "string",
+      "label": "Players",
+      "description": "Everyone on the ladder, separated by commas: Anna, Ben, Charlotte. Up to 10 letters per name. A rating belongs to its name: rename a player and they start fresh (the old name keeps its rating if it comes back).",
+      "max_length": 255,
+      "default": ""
+    },
+    "k_factor": {
+      "type": "enum",
+      "label": "Rating swing",
+      "description": "The Elo K-factor: how many points one match can move a rating. Higher reacts faster to form, lower is steadier.",
+      "options": [
+        {
+          "value": "16",
+          "label": "Steady (K 16)"
+        },
+        {
+          "value": "24",
+          "label": "Balanced (K 24)"
+        },
+        {
+          "value": "32",
+          "label": "Classic (K 32)"
+        },
+        {
+          "value": "48",
+          "label": "Lively (K 48)"
+        }
+      ],
+      "default": "32"
+    },
+    "start_rating": {
+      "type": "enum",
+      "label": "Starting rating",
+      "description": "The rating a new player starts with.",
+      "options": [
+        {
+          "value": "1000",
+          "label": "1000"
+        },
+        {
+          "value": "1200",
+          "label": "1200"
+        },
+        {
+          "value": "1500",
+          "label": "1500"
+        }
+      ],
+      "default": "1000"
+    },
+    "boost": {
+      "type": "boolean",
+      "label": "Faster start for new players",
+      "description": "A player's first 10 matches count double, so newcomers find their place quickly.",
+      "default": true
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sound",
+      "default": true
+    }
+  }
+}
