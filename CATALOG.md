@@ -5,6 +5,7 @@ Ladder ranks your group by **Elo rating**, for anything two people play against 
 - The ranking one player at a time: gold, silver and bronze medals for the top three (the leader's medal glints), the rating in big outlined digits, the last match's change in green or red, and the record as wins-draws-losses
 - A versus screen in blue and red for every match: the winner's side lights up with a crown, and both rating changes show before you save
 - A green badge for every win, a blue one for a draw, and confetti when someone takes the top spot
+- After each saved match the LED blinks once: green for a win, blue for a draw, gold for a new leader
 - The back display shows the whole table, and before saving each player's chance and what a win, a draw or a loss would do to both ratings
 
 ## Elo, briefly
