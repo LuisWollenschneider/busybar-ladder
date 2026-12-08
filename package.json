@@ -1,7 +1,7 @@
 {
   "name": "busybar-ladder",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Elo ladder for any game: pick two players, enter who won, watch the ranking.",
   "author": "LuisWollenschneider",
   "type": "module",
